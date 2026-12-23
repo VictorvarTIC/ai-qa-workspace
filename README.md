@@ -1,6 +1,6 @@
 # AI QA Workspace
 
-![Tests](https://github.com/VictorvarTIC/ai-qa-workspace/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/victor-vartic/ai-qa-workspace/actions/workflows/tests.yml/badge.svg)
 
 A template for running real QA work with an AI coding assistant ([Claude Code](https://docs.claude.com/en/docs/claude-code/overview))
 as a disciplined teammate — not a chatbot that guesses. It packages the rules, skills,

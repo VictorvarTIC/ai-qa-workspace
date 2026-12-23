@@ -1,0 +1,13 @@
+{
+  "_comment": "Maps a ticket key prefix to a project folder and its context. Fictional example data — replace with your own.",
+  "projects": [
+    {
+      "name": "demo-payments",
+      "prefixes": ["DEMO"],
+      "service_name": "Demo Payments",
+      "repo": "https://git.example.com/demo/payments.git",
+      "tms_feature": "Demo Payments",
+      "db_profile": "DEMO"
+    }
+  ]
+}

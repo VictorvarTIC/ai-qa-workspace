@@ -1,0 +1,23 @@
+{
+  "_comment": "Example MCP servers for Claude Code. Copy to .mcp.json and fill in your own. Keep real tokens in a password manager or environment variables, never here. See docs/INTEGRATIONS.md.",
+  "mcpServers": {
+    "task-tracker": {
+      "_comment": "Issue tracker (Jira, Linear, GitHub Issues, ...). Replace command/args with your server.",
+      "command": "npx",
+      "args": ["-y", "<your-tracker-mcp-server>"],
+      "env": {
+        "TRACKER_BASE_URL": "https://tracker.example.com",
+        "TRACKER_TOKEN": "${TRACKER_TOKEN}"
+      }
+    },
+    "test-management": {
+      "_comment": "Test management system (Allure TestOps, TestRail, Zephyr, ...).",
+      "command": "npx",
+      "args": ["-y", "<your-tms-mcp-server>"],
+      "env": {
+        "TMS_BASE_URL": "https://tms.example.com",
+        "TMS_TOKEN": "${TMS_TOKEN}"
+      }
+    }
+  }
+}

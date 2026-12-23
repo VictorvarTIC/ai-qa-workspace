@@ -1,5 +1,7 @@
 # AI QA Workspace
 
+![Tests](https://github.com/VictorvarTIC/ai-qa-workspace/actions/workflows/tests.yml/badge.svg)
+
 A template for running real QA work with an AI coding assistant ([Claude Code](https://docs.claude.com/en/docs/claude-code/overview))
 as a disciplined teammate — not a chatbot that guesses. It packages the rules, skills,
 templates and a searchable task archive that make an AI assistant **grounded, safe and
@@ -105,4 +107,4 @@ to the templates — flagging anything it can't verify instead of inventing it.
 - [x] Runnable Playwright + TypeScript example (local mock, tests and `tsc` pass)
 - [x] MCP integration guide for a tracker and a TMS
 - [ ] Worked MCP server examples wired into a session
-- [ ] CI workflow running the archive tests on every push
+- [x] CI workflow running the Python and Playwright tests on every push to `main`

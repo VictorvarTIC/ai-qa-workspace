@@ -5,8 +5,8 @@
 ## Deposit end to end
 
 - **Why it's critical:** no deposits = no revenue.
-- **Steps:** create deposit session → provider page → pay → webhook → deposit `sold`.
-- **Checks:** HTTP 201 on session; deposit row reaches `sold`; balance updated.
+- **Steps:** create deposit session → provider page → pay → webhook → deposit `completed`.
+- **Checks:** HTTP 201 on session; deposit row reaches `completed`; balance updated.
 - **Known risks:** limits cached (`RISK_PATTERNS` — limit not applied immediately); synthetic
   callback can't finalize; duplicate/parallel deposits (idempotency).
 
